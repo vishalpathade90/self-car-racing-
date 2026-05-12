@@ -1,0 +1,6 @@
+flask
+pygame
+gymnasium
+stable-baselines3
+numpy
+torch

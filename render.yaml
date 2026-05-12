@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rl-car-game
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
